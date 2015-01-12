@@ -1,3 +1,3 @@
 Welcome to the AIT-Rescue wiki!
 
-[マニュアル](../Home(JA))
+[マニュアル](Home(JA))
